@@ -94,5 +94,5 @@ crm_minimalista/
 **Ailen Denis Vazquez**, estudiante de la Tecnicatura Superior en Desarrollo de Software.
 Este proyecto es parte del cursado de **Programación con Python**.
 
-[![GitHub](https://img.shields.io/badge/GitHub-AilenVazquez-181717?style=flat-square&logo=github)]
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ailen--vazquez-0A66C2?style=flat-square&logo=linkedin&logoColor=white)]
+[![GitHub](https://img.shields.io/badge/GitHub-AilenVazquez-181717?style=flat-square&logo=github)](https://github.com/AilenVazquez)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ailen--vazquez-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ailen-vazquez)
